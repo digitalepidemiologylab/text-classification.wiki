@@ -34,3 +34,10 @@ save_model:false min_num_tokens:0 min_num_chars:0 standardize_punctuation:true r
 asciify_emojis:false expand_contractions:true remove_emojis:false asciify:false \
   -p dim:val:10,20,30,50,100 n_grams:val:1,2,3 num_epochs:val:100,200,300 learning_rate:val:0.06,0.08,0.1,0.12
 ```
+
+Running this script should generate a file `config.category_merged_grid_v1.json`.
+
+You can now run this config. For FastText we can run this config in parallel:
+```bash
+python main.py train -c config.category_merged_grid_v1.json --parallel
+```
